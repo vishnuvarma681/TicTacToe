@@ -1,0 +1,4 @@
+<resources>
+    <string name="appName">Tic Tac Toe</string>
+    <string name="Start">START GAME</string>
+</resources>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="#0D3131"
+    android:orientation="vertical"
+    tools:context=".MainPage">
+
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="3">
+
+        <Button
+            android:id="@+id/btn1"
+            android:backgroundTint="@color/btn_color"
+            android:layout_margin="9dp"
+            android:onClick="check"
+            android:textColor="#0B0A0A"
+            android:textColorHint="#0B0A0A"
+            android:textStyle="bold|italic"
+            android:textSize="30dp"
+            android:text=""
+            />
+        <Button
+            android:id="@+id/btn2"
+            android:backgroundTint="@color/btn_color"
+            android:layout_margin="9dp"
+            android:onClick="check"
+            android:textColor="#0B0A0A"
+            android:textColorHint="#0B0A0A"
+            android:textSize="30dp"
+            android:textStyle="bold|italic"/>
+        <Button
+            android:id="@+id/btn3"
+            android:backgroundTint="@color/btn_color"
+            android:layout_margin="9dp"
+            android:onClick="check"
+            android:textColor="#0B0A0A"
+            android:textColorHint="#0B0A0A"
+            android:textSize="30dp"
+            android:textStyle="bold|italic"/>
+        <Button
+            android:id="@+id/btn4"
+            android:backgroundTint="@color/btn_color"
+            android:layout_margin="9dp"
+            android:onClick="check"
+            android:textColor="#0B0A0A"
+            android:textColorHint="#0B0A0A"
+            android:textSize="30dp"
+            android:textStyle="bold|italic"/>
+        <Button
+            android:id="@+id/btn5"
+            android:backgroundTint="@color/btn_color"
+            android:layout_margin="9dp"
+            android:onClick="check"
+            android:textColor="#0B0A0A"
+            android:textSize="30dp"
+            android:textColorHint="#0B0A0A"
+            android:textStyle="bold|italic"/>
+        <Button
+            android:id="@+id/btn6"
+            android:backgroundTint="@color/btn_color"
+            android:layout_margin="9dp"
+            android:onClick="check"
+            android:textColor="#0B0A0A"
+            android:textSize="30dp"
+            android:textColorHint="#0B0A0A"
+            android:textStyle="bold|italic"/>
+        <Button
+            android:id="@+id/btn7"
+            android:backgroundTint="@color/btn_color"
+            android:layout_margin="9dp"
+            android:onClick="check"
+            android:textColor="#0B0A0A"
+            android:textSize="30dp"
+            android:textColorHint="#0B0A0A"
+            android:textStyle="bold|italic"/>
+        <Button
+            android:id="@+id/btn8"
+            android:backgroundTint="@color/btn_color"
+            android:layout_margin="9dp"
+            android:onClick="check"
+            android:textColor="#0B0A0A"
+            android:textSize="30dp"
+            android:textColorHint="#0B0A0A"
+            android:textStyle="bold|italic"/>
+        <Button
+            android:id="@+id/btn9"
+            android:backgroundTint="@color/btn_color"
+            android:layout_margin="9dp"
+            android:onClick="check"
+            android:textColor="#0B0A0A"
+            android:textSize="30dp"
+            android:textColorHint="#0B0A0A"
+            android:textStyle="bold|italic"/>
+
+    </GridLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtResult"
+        android:text=""
+        android:textColor="@color/txt"
+        android:textSize="50dp"
+        android:textStyle="italic|bold"
+        android:padding="40dp"
+        />
+
+
+
+</LinearLayout>
